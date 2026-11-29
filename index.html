@@ -3,59 +3,95 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Christall Control Panel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christall Ultimate Control Panel</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#09080d;color:#f8edf5;font-family:Arial,sans-serif}
-header{padding:28px 20px;text-align:center;background:linear-gradient(135deg,#241323,#100e17);border-bottom:1px solid #633653}
-h1{color:#ffb5df;margin:5px}
-header p{color:#c9a9bd}
-main{max-width:850px;margin:25px auto;padding:15px}
-.card{background:#17131d;border:1px solid #493044;border-radius:15px;padding:20px;margin-bottom:16px}
-h2{font-size:18px;color:#ffb5df}
-.status{color:#ffcf8a}
-.item{padding:13px 0;border-bottom:1px solid #332735}
+body{
+ margin:0;background:#09080d;color:#fff;
+ font-family:Arial,sans-serif;
+}
+header{
+ text-align:center;padding:35px 15px;
+ background:linear-gradient(135deg,#30142c,#100d17);
+ border-bottom:1px solid #a34b83;
+}
+header h1{color:#ffb5df;font-size:28px}
+header p{color:#d6b8ce;letter-spacing:3px}
+.container{max-width:850px;margin:25px auto;padding:15px}
+.card{
+ background:#17131d;border:1px solid #51334d;
+ border-radius:15px;padding:20px;margin-bottom:18px;
+}
+h2{color:#ffb5df;font-size:19px}
+.status{color:#ffd58d;font-weight:bold}
+.online{color:#8ce5ae}
+.item{
+ padding:14px 0;border-bottom:1px solid #382c39;
+ display:flex;justify-content:space-between;gap:10px;
+}
 .item:last-child{border:0}
-button{background:#d85b9f;color:white;border:0;border-radius:9px;padding:12px 18px;font-weight:bold}
-button:disabled{opacity:.6}
-small{color:#b9a7b5}
+.tag{color:#e9a9d0}
+button{
+ background:#d85b9f;color:white;border:0;
+ padding:12px 18px;border-radius:9px;font-weight:bold;
+}
+button:disabled{opacity:.55}
+code{color:#ffb5df}
 footer{text-align:center;padding:25px;color:#a997a5}
 </style>
 </head>
 <body>
+
 <header>
-<h1>𓆩♡𓆪 Christall 𓆩♡𓆪</h1>
+<h1>𓆩♡𓆪 𝓒𝓱𝓻𝓲𝓼𝓽𝓪𝓵𝓵 𓆩♡𓆪</h1>
 <p>ULTIMATE CONTROL PANEL</p>
 </header>
-<main>
+
+<div class="container">
+
 <div class="card">
-<h2>Bot Overview</h2>
-<p>Status: <span class="status">Belum terhubung</span></p>
-<p>Dashboard: <span style="color:#8de2b1">Online (Website)</span></p>
-<small>Panel web sudah tampil. Koneksi bot membutuhkan backend aman.</small>
+<h2>♡ Bot Overview</h2>
+<p>Bot Name: <b>Christall</b></p>
+<p>Bot Status: <span class="status">Menunggu koneksi</span></p>
+<p>Website Status: <span class="online">Published</span></p>
 </div>
+
 <div class="card">
-<h2>Control Center</h2>
-<div class="item">Discord Utility — <small>Menunggu koneksi</small></div>
-<div class="item">Welcome & Goodbye — <small>Menunggu koneksi</small></div>
-<div class="item">Moderation Tools — <small>Menunggu koneksi</small></div>
-<div class="item">Quest Helper — <small>Menunggu koneksi</small></div>
-<div class="item">Shortlink Helper — <small>Menunggu koneksi</small></div>
+<h2>♡ Control Center</h2>
+<div class="item"><span>Discord Utility</span><span class="tag">Coming Soon</span></div>
+<div class="item"><span>Welcome & Goodbye</span><span class="tag">Coming Soon</span></div>
+<div class="item"><span>Moderation Tools</span><span class="tag">Coming Soon</span></div>
+<div class="item"><span>Quest Helper</span><span class="tag">Coming Soon</span></div>
+<div class="item"><span>Shortlink Helper</span><span class="tag">Coming Soon</span></div>
 </div>
+
 <div class="card">
-<h2>Command Guide</h2>
-<p>/halo — Sapaan bot</p>
-<p>/ping — Cek respons bot</p>
-<p>/serverinfo — Informasi server</p>
-<p>!help — Bantuan perintah</p>
+<h2>♡ Command Guide</h2>
+<p><code>/halo</code> — Sapaan bot</p>
+<p><code>/ping</code> — Cek respons bot</p>
+<p><code>/serverinfo</code> — Informasi server</p>
+<p><code>!help</code> — Daftar bantuan</p>
 </div>
+
 <div class="card">
-<h2>Admin Access</h2>
-<p>Login Discord akan ditambahkan setelah backend keamanan disiapkan.</p>
-<button disabled>Login Discord (Coming Soon)</button>
+<h2>♡ Admin Access</h2>
+<p>Login Discord akan diaktifkan setelah backend keamanan disiapkan.</p>
+<button disabled>Login Discord — Coming Soon</button>
 </div>
-</main>
-<footer>CHRISTALL © 2026 · Secure Control Panel</footer>
+
+<div class="card">
+<h2>♡ Security</h2>
+<p>Bot token disimpan secara rahasia di server bot.</p>
+<p>Dashboard publik hanya untuk melihat informasi.</p>
+<p>Kontrol admin memerlukan autentikasi Discord.</p>
+</div>
+
+</div>
+
+<footer>
+𓆩♡𓆪 CHRISTALL CONTROL PANEL © 2026
+</footer>
+
 </body>
 </html>
